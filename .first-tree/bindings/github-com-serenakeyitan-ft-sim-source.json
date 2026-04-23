@@ -1,0 +1,12 @@
+{
+  "bindingMode": "standalone-source",
+  "entrypoint": "/",
+  "remoteUrl": "https://github.com/serenakeyitan/ft-sim-source.git",
+  "rootKind": "git-repo",
+  "scope": "repo",
+  "sourceId": "github-com-serenakeyitan-ft-sim-source",
+  "sourceName": "ft-sim-source",
+  "treeMode": "dedicated",
+  "treeRepoName": "ft-sim-source-tree",
+  "schemaVersion": 3
+}
